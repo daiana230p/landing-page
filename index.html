@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>90 Day Shred Challenge</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{--accent:#ff4d4d;--bg:#f7f9fc;--card:#ffffff;--muted:#6b7280}
+  *{box-sizing:border-box} body{font-family:Inter,system-ui,Arial;color:#0f1724;margin:0;background:var(--bg);-webkit-font-smoothing:antialiased}
+  .wrap{max-width:980px;margin:40px auto;padding:24px}
+  .hero{display:flex;gap:32px;align-items:center;flex-wrap:wrap}
+  .card{background:var(--card);padding:28px;border-radius:12px;box-shadow:0 6px 20px rgba(12,18,29,0.06);flex:1;min-width:280px}
+  h1{margin:0 0 8px;font-size:28px;line-height:1.05}
+  p.lead{color:var(--muted);margin:0 0 18px}
+  ul.benef{padding-left:18px;margin:12px 0 18px;color:#0f1724}
+  .cta{display:flex;gap:12px;flex-wrap:wrap}
+  .btn{background:var(--accent);color:#fff;padding:12px 18px;border-radius:8px;border:0;cursor:pointer;font-weight:600}
+  .btn.ghost{background:transparent;border:1px solid #e2e8f0;color:#0b1220}
+  .form-row{display:flex;gap:8px;margin-top:12px}
+  input[type="text"], input[type="email"]{flex:1;padding:10px;border-radius:8px;border:1px solid #e6e9ef}
+  .small{font-size:13px;color:var(--muted);margin-top:10px}
+  .thumb{flex:1;min-width:260px}
+  .features{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:18px}
+  .feat{background:#fbfdff;padding:14px;border-radius:10px;border:1px solid #eef3ff}
+  footer{margin-top:22px;font-size:13px;color:var(--muted)}
+  @media(max-width:760px){.hero{flex-direction:column-reverse}}
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="hero">
+      <div class="card">
+        <h1>Get Fit in 90 Days — No Gym Required</h1>
+        <p class="lead">Burn fat, build lean muscle, and transform your body at home with the <strong>90 Day Shred Challenge</strong>.</p>
+
+        <ul class="benef">
+          <li>Simple home workouts for all fitness levels</li>
+          <li>No equipment needed — just 20 mins/day</li>
+          <li>Complete day-by-day plan + nutrition guide</li>
+        </ul>
+
+        <div class="features">
+          <div class="feat"><strong>Proven Results</strong><div class="small">Thousands of people have already transformed</div></div>
+          <div class="feat"><strong>No Gym Needed</strong><div class="small">Train anytime, anywhere — perfect for home</div></div>
+          <div class="feat"><strong>Bonus Nutrition Tips</strong><div class="small">Included free with your eBook</div></div>
+        </div>
+
+        <div style="margin-top:18px" class="small">
+          <strong>Special offer:</strong> Download a free sample + get 10% off the full program (limited time).
+        </div>
+
+        <div style="margin-top:14px" class="cta">
+          <button class="btn" onclick="document.getElementById('leadform').scrollIntoView({behavior:'smooth'})">Get Free Sample</button>
+          <button class="btn ghost" onclick="alert('More info will be sent to your email.')">Learn More</button>
+        </div>
+      </div>
+
+      <div class="thumb">
+        <div class="card">
+          <h3>Download Your Free Sample</h3>
+          <form id="leadform" action="https://formspree.io/f/YOUR_FORMSPREE_ID" method="POST">
+            <div style="display:flex;flex-direction:column;gap:8px">
+              <input type="text" name="name" placeholder="Your name" required>
+              <input type="email" name="email" placeholder="Your best email" required>
+            </div>
+            <div style="margin-top:12px;display:flex;gap:8px">
+              <button class="btn" type="submit">Send Me the Sample</button>
+              <button class="btn ghost" type="button" onclick="window.location='#'">Buy Full Program</button>
+            </div>
+            <div class="small">By submitting, you agree to receive our emails. No spam, ever.</div>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <footer>
+      <div>Testimonials: “I lost 8kg in 3 months!” — Happy Client</div>
+      <div style="margin-top:10px">© <span id="year"></span> 90 Day Shred Challenge — Privacy Policy | Terms</div>
+    </footer>
+  </div>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
